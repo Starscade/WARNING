@@ -1,2 +1,3 @@
 # WARNING
-ARE YOU SURE?
+
+`warn.sh 'Are you sure you want to proceed?'`

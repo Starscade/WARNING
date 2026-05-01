@@ -1,3 +1,3 @@
 # WARNING
 
-`warn.sh 'Are you sure you want to proceed?'`
+`./warn.sh 'Are you sure you want to proceed?'`

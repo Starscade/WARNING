@@ -13,6 +13,6 @@ if whiptail --title "WARNING" \
 	printf "  \033[1;31mEXITED\033[0m\n"
 	printf "\n"
 
-	exit
+	exit 1
 
 fi

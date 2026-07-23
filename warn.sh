@@ -2,6 +2,8 @@
 
 export NEWT_COLORS='root=,red:window=,red:border=red,red:shadow=,red:title=white,red:textbox=white,red:button=,red'
 
+command -v whiptail || exit 1
+
 if whiptail --title "WARNING" \
 	--yesno "${1:-Continue?}" \
 	--fb \
